@@ -1,0 +1,24 @@
+[project]
+name = "llm-simulation-agent"
+version = "0.1.0"
+description = "LLM agent for materials science simulations using LangChain + GPT-3.5-turbo"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "ase>=3.23.0",
+    "pyyaml>=6.0",
+    "jupyter>=1.1.0",
+    "ipykernel>=6.29.0",
+    "notebook>=7.0.0",
+    "python-dotenv>=1.2.1",
+    "pycalphad>=0.11",
+    "matplotlib>=3.8",
+    "requests>=2.31.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipywidgets>=8.1.0",
+]
